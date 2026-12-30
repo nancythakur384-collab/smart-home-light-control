@@ -1,41 +1,63 @@
-# Smart Home Light Control
+# Smart Home Light Control System
 
-## Project overview
-Smart Home Light Control is a simple browser-based simulation of an IoT home lighting dashboard. It allows a user to switch lights in different rooms on and off from one screen.
+A simple and interactive web-based Smart Home Light Control System that allows users to control room lights through a dashboard.
 
-## Project scope
-- Display four rooms: Living Room, Bedroom, Kitchen and Study Room.
-- Switch each room light ON or OFF.
-- Turn all simulated lights ON or OFF together.
-- Display the number of active lights and the overall home status.
-- Show a message when a light state changes.
+Live Demo
 
-## Important implementation note
-This is a software-only demonstration. It does not connect to real bulbs, sensors, Wi-Fi modules, Arduino or ESP8266 hardware. The interface simulates the user-control part of a smart lighting system.
+"Click here to view the project" (https://nancythakur384-collab.github.io/smart-home-light-control/)
 
-## Technologies used
-- HTML: page structure
-- CSS: layout and styling
-- JavaScript: light switching and dashboard updates
+Project Screenshot
 
-## How to run
+"Smart Home Dashboard" (smart-home-dashboard.png.jpg)
+
+Features
+
+- Control lights in different rooms.
+- Turn individual room lights ON and OFF.
+- Turn all lights ON or OFF using control buttons.
+- Display the current light status.
+- Show the total number of lights switched ON.
+- Responsive and user-friendly dashboard.
+
+Technologies Used
+
+- HTML5 – Structure of the webpage.
+- CSS3 – Styling and dashboard design.
+- JavaScript – Light control functionality and interactivity.
+
+How to Run the Project
+
 1. Download or clone this repository.
-2. Open `index.html` in a web browser.
-3. Use the switches or the Turn all on / Turn all off buttons.
+2. Open the project folder.
+3. Open "index.html" in any web browser.
+4. Use the dashboard buttons to control the lights.
 
-## Files
-- `index.html` - main webpage
-- `style.css` - design and responsive layout
-- `script.js` - interactive functionality
+Project Files
 
-## Intern details
+- "index.html" – Main webpage structure.
+- "style.css" – Styling and layout.
+- "script.js" – Light control functionality.
+- "smart-home-dashboard.png.jpg" – Project screenshot.
+- "README.md" – Project documentation.
+
+Project Scope
+
+This project is a software-based simulation of a smart home lighting system. It demonstrates how room lights can be controlled through a web dashboard. It does not currently connect to physical IoT devices or control real lights.
+
+Future Enhancements
+
+- Integration with Arduino or ESP32.
+- Real-time control of physical lights.
+- Mobile application integration.
+- Voice-controlled lighting system.
+
+Internship Details
+
 - Intern ID: CIS1462
-- Full Name: Nancy Thakur
-- Number of Weeks: 12 weeks
-- Project Name: Smart Home Light Control
+- Name: Nancy Thakur
+- Project Name: Smart Home Light Control System
+- Domain: Internet of Things (IoT)
 
-## Screenshots
-Add screenshots of the running project here after opening `index.html` in a browser.
+---
 
-## Future improvements
-The simulation can later be connected to an ESP8266/ESP32 and relay module to control physical lights. This hardware connection is not included in the current version.
+Developed as a Smart Home Light Control project.
