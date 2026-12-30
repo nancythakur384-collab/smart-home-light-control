@@ -29,9 +29,9 @@ This is a software-only demonstration. It does not connect to real bulbs, sensor
 - `script.js` - interactive functionality
 
 ## Intern details
-- Intern ID: [Enter your intern ID]
-- Full Name: [Enter your full name]
-- Number of Weeks: [Enter the required number of weeks]
+- Intern ID: [CIS1462]
+- Full Name: [Nancy Thakur]
+- Number of Weeks: [12 weeks]
 - Project Name: Smart Home Light Control
 
 ## Screenshots
