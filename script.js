@@ -1,4 +1,5 @@
 
+
 const switches = document.querySelectorAll(".light-toggle");
 const lightsOn = document.getElementById("lightsOn");
 const homeStatus = document.getElementById("homeStatus");
@@ -14,12 +15,15 @@ function updateDashboard(roomName = "Home") {
     if (toggle.checked) {
       count++;
       state.textContent = "ON";
+      card.classList.add("active");
     } else {
       state.textContent = "OFF";
+      card.classList.remove("active");
     }
   });
 
   lightsOn.textContent = count;
+
   homeStatus.textContent =
     count === 0 ? "All off" :
     count === switches.length ? "All on" : "Partially on";
@@ -43,3 +47,6 @@ document.getElementById("allOff").addEventListener("click", () => {
   switches.forEach(toggle => toggle.checked = false);
   updateDashboard("All rooms");
 });
+
+updateDashboard();
+
