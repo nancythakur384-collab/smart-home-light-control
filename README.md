@@ -55,8 +55,10 @@ This project is a software-based simulation of a smart home lighting system. It 
 ## Internship Details
 
 - Intern ID: CIS1462
+- Name: Nancy Thakur
 - Project Name: Smart Home Light Control System
 - Domain: Internet of Things (IoT)
+- Internship Duration: 12 Weeks
 
 ---
 
