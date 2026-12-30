@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Home Light Control</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div>
+        <p class="eyebrow">SMART HOME</p>
+        <h1>Light Control</h1>
+        <p class="subtitle">A simple browser-based IoT lighting simulation</p>
+      </div>
+      <div class="home-icon" aria-hidden="true">⌂</div>
+    </header>
+
+    <section class="summary" aria-label="Lighting summary">
+      <div><span class="summary-label">TOTAL LIGHTS</span><strong id="totalLights">4</strong></div>
+      <div><span class="summary-label">LIGHTS ON</span><strong id="lightsOn">0</strong></div>
+      <div><span class="summary-label">STATUS</span><strong id="homeStatus">All off</strong></div>
+    </section>
+
+    <section class="rooms">
+      <div class="section-heading">
+        <h2>Room controls</h2>
+        <p>Switch each light on or off</p>
+      </div>
+
+      <article class="room-card" data-room="Living Room">
+        <div class="room-symbol">L</div>
+        <div class="room-info"><h3>Living Room</h3><p>Main room light</p></div>
+        <label class="switch"><input type="checkbox" class="light-toggle" aria-label="Living Room light"><span></span></label>
+        <span class="state">OFF</span>
+      </article>
+
+      <article class="room-card" data-room="Bedroom">
+        <div class="room-symbol">B</div>
+        <div class="room-info"><h3>Bedroom</h3><p>Bedroom light</p></div>
+        <label class="switch"><input type="checkbox" class="light-toggle" aria-label="Bedroom light"><span></span></label>
+        <span class="state">OFF</span>
+      </article>
+
+      <article class="room-card" data-room="Kitchen">
+        <div class="room-symbol">K</div>
+        <div class="room-info"><h3>Kitchen</h3><p>Kitchen light</p></div>
+        <label class="switch"><input type="checkbox" class="light-toggle" aria-label="Kitchen light"><span></span></label>
+        <span class="state">OFF</span>
+      </article>
+
+      <article class="room-card" data-room="Study Room">
+        <div class="room-symbol">S</div>
+        <div class="room-info"><h3>Study Room</h3><p>Study table light</p></div>
+        <label class="switch"><input type="checkbox" class="light-toggle" aria-label="Study Room light"><span></span></label>
+        <span class="state">OFF</span>
+      </article>
+    </section>
+
+    <section class="actions">
+      <button id="allOn" type="button">Turn all on</button>
+      <button id="allOff" type="button" class="secondary">Turn all off</button>
+    </section>
+
+    <p class="notice" id="message" role="status">Simulation ready. Choose a room to control its light.</p>
+    <footer>Project demonstration · Software simulation only · No physical hardware connected</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+* { box-sizing: border-box; }
+:root { font-family: Arial, Helvetica, sans-serif; color: #172033; background: #eef2f8; }
+body { margin: 0; min-height: 100vh; padding: 28px 16px; }
+.app { width: min(720px, 100%); margin: 0 auto; background: #fff; border-radius: 22px; padding: 30px; box-shadow: 0 14px 45px rgba(28, 43, 72, .10); }
+header { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.eyebrow { color: #5965d8; font-weight: 800; letter-spacing: 2px; font-size: 12px; margin: 0 0 8px; }
+h1 { font-size: clamp(28px, 5vw, 40px); margin: 0; }
+.subtitle { color: #778198; margin: 9px 0 0; }
+.home-icon { display: grid; place-items: center; width: 58px; height: 58px; border-radius: 18px; background: #eef0ff; color: #5965d8; font-size: 34px; }
+.summary { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 28px 0 32px; }
+.summary div { background: #f5f7fc; border-radius: 14px; padding: 16px; }
+.summary-label { display: block; color: #8791a5; font-size: 10px; font-weight: 800; letter-spacing: 1px; margin-bottom: 9px; }
+.summary strong { font-size: 22px; }
+.section-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 14px; }
+h2 { margin: 0; font-size: 20px; }
+.section-heading p { margin: 0; color: #8791a5; font-size: 13px; }
+.room-card { display: flex; align-items: center; gap: 14px; padding: 15px; border: 1px solid #e8ebf2; border-radius: 15px; margin: 10px 0; transition: background .2s, border-color .2s; }
+.room-card.active { background: #fffdf2; border-color: #f0d875; }
+.room-symbol { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 12px; background: #eef0ff; color: #5965d8; font-weight: 800; }
+.room-info { flex: 1; }
+.room-info h3 { margin: 0 0 5px; font-size: 15px; }
+.room-info p { margin: 0; color: #8992a5; font-size: 12px; }
+.state { min-width: 34px; color: #8b93a4; font-size: 11px; font-weight: 800; }
+.active .state { color: #a47b00; }
+.switch { position: relative; display: inline-block; width: 48px; height: 27px; }
+.switch input { opacity: 0; width: 0; height: 0; }
+.switch span { position: absolute; inset: 0; cursor: pointer; background: #cbd1dc; border-radius: 20px; transition: .2s; }
+.switch span:before { content: ""; position: absolute; width: 21px; height: 21px; left: 3px; top: 3px; border-radius: 50%; background: white; transition: .2s; box-shadow: 0 1px 4px #0002; }
+.switch input:checked + span { background: #5965d8; }
+.switch input:checked + span:before { transform: translateX(21px); }
+.switch input:focus-visible + span { outline: 3px solid #aeb5ff; outline-offset: 3px; }
+.actions { display: flex; gap: 12px; margin-top: 22px; }
+button { flex: 1; border: 0; border-radius: 12px; padding: 14px; background: #5965d8; color: white; font-weight: 800; cursor: pointer; }
+button.secondary { color: #46506a; background: #edf0f6; }
+button:hover { filter: brightness(.96); }
+.notice { padding: 13px 15px; border-radius: 12px; background: #f4f6ff; color: #5965a3; font-size: 13px; margin: 20px 0 0; }
+footer { color: #9aa2b1; text-align: center; font-size: 11px; margin-top: 24px; }
+@media (max-width: 520px) {
+  body { padding: 12px; }
+  .app { padding: 20px 16px; border-radius: 17px; }
+  .summary { gap: 7px; }
+  .summary div { padding: 12px 9px; }
+  .summary strong { font-size: 18px; }
+  .section-heading { display: block; }
+  .section-heading p { margin-top: 6px; }
+  .room-card { gap: 9px; padding: 12px 9px; }
+  .room-info h3 { font-size: 13px; }
+  .room-info p { font-size: 11px; }
+  .state { min-width: 26px; font-size: 10px; }
+}
